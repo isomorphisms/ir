@@ -10,7 +10,7 @@ on:
       - 'code/**'
   push:
     branches:
-      - trunk
+      - ir
     paths:
       - '.github/workflows/armv7-termux.yml'
       - 'build-armv7-termux'
